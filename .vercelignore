@@ -1,0 +1,13 @@
+# Interní soubory — zůstávají v gitu (a tedy dostupné na jiném počítači),
+# ale nenasazují se na web. Bez tohoto je Vercel servíruje veřejně:
+# recpic.cz/recpic-seo-podklady.md by si mohl přečíst kdokoliv.
+
+# Dokumentace, zadání, podklady, návrhy textů
+*.md
+
+# Generátory — zdrojové skripty, na webu nemají co dělat
+execution/
+
+# Pracovní složky
+readmeFiles/
+.tmp/
